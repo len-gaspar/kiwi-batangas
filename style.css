@@ -1,0 +1,200 @@
+/* Custom UI Palette Extracted Directly From Your Logo Colors */
+:root {
+  --kiwi-green: #599726;       /* The bright green skin/pulp accent */
+  --kiwi-gold: #D4A339;        /* The premium golden kiwi flesh */
+  --kiwi-red-core: #C84626;    /* The rich red core element */
+  --tech-dark: #141C19;        /* Technical clean charcoal black */
+  --bg-workspace: #F3F6F4;
+  
+  --font-primary: 'Plus Jakarta Sans', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+body {
+  background-color: var(--bg-workspace);
+  font-family: var(--font-primary);
+  color: #1c2220;
+  letter-spacing: -0.2px;
+}
+
+.news-wrapper {
+  max-width: 1400px;
+  margin: 0 auto;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 20px;
+}
+
+/* Header Utilities */
+.logo-wrapper {
+  height: 52px;
+  display: flex;
+  align-items: center;
+}
+
+.brand-logo-img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+}
+
+.vertical-divider {
+  width: 1px;
+  height: 32px;
+  background-color: #E2E8F0;
+}
+
+.navbar-custom-border {
+  border-bottom: 3px solid var(--kiwi-green);
+}
+
+/* Base Bento Layout Card Configurations */
+.bento-card {
+  border-radius: 24px;
+  border: 1px solid #E3EAE6;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+}
+
+.bento-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(89, 151, 38, 0.08) !important;
+}
+
+/* Distinct Top Colored Accent Bars matching logo themes */
+.border-top-gold { border-top: 5px solid var(--kiwi-gold) !important; }
+.border-top-red { border-top: 5px solid var(--kiwi-red-core) !important; }
+.border-top-green { border-top: 5px solid var(--kiwi-green) !important; }
+
+/* Tech-Media Asymmetrical Hero Layout */
+.kiwi-wave-card {
+  background: linear-gradient(135deg, var(--tech-dark) 0%, #080C0B 100%);
+  clip-path: polygon(0% 0%, 93% 0%, 100% 9%, 100% 100%, 0% 100%);
+  border-left: 6px solid var(--kiwi-green);
+  border-top: none;
+}
+
+/* Navigation Pillar Buttons styling */
+.nav-pill-btn {
+  padding: 8px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  color: #4A524F;
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.nav-pill-btn.active, .nav-pill-btn:hover {
+  background-color: var(--kiwi-green);
+  color: #ffffff !important;
+}
+
+/* Rounded Action Button Tweaks */
+.arrow-diagonal-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.arrow-kiwi-green {
+  border: 1px solid var(--kiwi-green);
+  color: var(--kiwi-green);
+}
+.arrow-kiwi-green:hover {
+  background-color: var(--kiwi-green);
+  color: white;
+}
+
+.arrow-tech {
+  border: 1px solid var(--tech-dark);
+  color: var(--tech-dark);
+}
+.arrow-tech:hover {
+  background-color: var(--tech-dark);
+  color: white;
+}
+
+/* Custom UI Brand Buttons */
+.btn-kiwi-green {
+  background-color: var(--kiwi-green);
+  border-color: var(--kiwi-green);
+}
+.btn-kiwi-green:hover {
+  background-color: #477A1E;
+}
+
+.btn-kiwi-red {
+  background-color: var(--kiwi-red-core);
+  border-color: var(--kiwi-red-core);
+  transition: background-color 0.2s;
+}
+.btn-kiwi-red:hover {
+  background-color: #A63418;
+}
+
+/* Badges styling matching the three kiwi variants */
+.badge-pill {
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bg-kiwi-red { background-color: var(--kiwi-red-core); }
+.badge-gold {
+  background-color: #FFF9E6;
+  color: var(--kiwi-gold);
+  border: 1px solid rgba(212, 163, 57, 0.3);
+}
+
+/* Color Palette Variable Anchors */
+.text-gold { color: var(--kiwi-gold) !important; }
+.text-green { color: var(--kiwi-green) !important; }
+.text-red { color: var(--kiwi-red-core) !important; }
+.text-tech { color: var(--tech-dark); }
+
+/* Interactive Hover States */
+.hover-text-green:hover { color: var(--kiwi-green) !important; cursor: pointer; }
+.hover-text-gold:hover { color: var(--kiwi-gold) !important; cursor: pointer; }
+
+/* Image and Decorative Placeholders */
+.story-img-placeholder {
+  width: 100%;
+  height: 180px;
+}
+.bg-kiwi-gradient-mock {
+  background: linear-gradient(135deg, #FFF9E6 0%, #EBF5E6 100%);
+  border: 1px dashed rgba(89, 151, 38, 0.2);
+}
+
+/* Utility Helpers */
+.font-serif { font-family: var(--font-serif); }
+.fs-7 { font-size: 0.85rem; }
+.fs-8 { font-size: 0.75rem; }
+.fs-9 { font-size: 0.65rem; }
+.pointer { cursor: pointer; }
+.tracking-tight { letter-spacing: -1px; }
+
+/* Desktop Grid Adjustments */
+@media (min-width: 768px) {
+  .border-end-md {
+    border-right: 1px solid #E8EFEA;
+    padding-right: 24px;
+  }
+}
+
+@media (max-width: 991px) {
+  .kiwi-wave-card {
+    clip-path: none;
+  }
+}

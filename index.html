@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiwi Batangas | Powered by Kiwi Digital Tech Inc.</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container-fluid news-wrapper px-4 py-3">
+    
+    <!-- Top Header Navigation -->
+<!-- Simply add "fixed-top" to your existing header classes -->
+<header class="d-flex justify-content-between align-items-center mb-4 bg-white p-3 rounded-4 shadow-sm navbar-custom-border fixed-top news-wrapper">      
+    <div class="d-flex align-items-center gap-3">
+        <div class="logo-wrapper">
+          <img src="logo.jpg" alt="Kiwi Digital Tech Inc. Logo" class="brand-logo-img">
+        </div>
+        <div class="vertical-divider d-none d-sm-block"></div>
+        <div class="d-none d-sm-block">
+          <h4 class="brand-title mb-0 fw-bold tracking-tight text-tech">Kiwi Batangas</h4>
+          <small class="text-muted fs-8 fw-semibold">Digital News Portal</small>
+        </div>
+      </div>
+      
+      <!-- Navigation Links with Green & Gold Accent Hover -->
+      <nav class="d-none d-lg-flex gap-2 bg-light p-1.5 rounded-pill">
+        <a href="#" class="nav-pill-btn active">Pangunahing Balita</a>
+        <a href="#" class="nav-pill-btn">Agrikultura</a>
+        <a href="#" class="nav-pill-btn">Negosyo</a>
+        <a href="#" class="nav-pill-btn">Tech & Innovation</a>
+        <a href="#" class="nav-pill-btn text-red"><i class="bi bi-exclamation-triangle-fill me-1 text-red"></i>VoxGuard</a>
+      </nav>
+
+      <div class="d-flex align-items-center gap-2">
+        <button class="btn btn-kiwi-green rounded-circle p-2.5 text-white"><i class="bi bi-search"></i></button>
+        <button class="btn btn-light rounded-circle p-2.5 d-lg-none"><i class="bi bi-list"></i></button>
+      </div>
+    </header>
+
+    <!-- Main News Landing Grid -->
+    <div class="row g-4" style="margin-top: 60px;">
+      
+      <!-- 1. MAIN HERO STORY (Deep Dark with vibrant Kiwi Green accent line and Red badges) -->
+      <div class="col-lg-8 col-md-12">
+        <div class="bento-card kiwi-wave-card text-white p-5 h-100 position-relative d-flex flex-column justify-content-between">
+          <div class="d-flex justify-content-between align-items-start">
+            <span class="badge-pill bg-kiwi-red text-white">Tech & Innovation</span>
+            <a href="#" class="arrow-diagonal-btn arrow-kiwi-green"><i class="bi bi-arrow-up-right"></i></a>
+          </div>
+          <div class="mt-5 pt-4">
+            <span class="text-kiwi-gold fw-bold fs-7 uppercase tracking-wider">Agrikultura sa Probinsya</span>
+            <h1 class="fw-extrabold display-5 tracking-tight my-2 text-white font-serif">Bagong pamamaraan ng pagpapatubo ng mga pananim, sinimulan na sa Batangas gamit ang Agri-Tech.</h1>
+            <p class="text-white-50 max-w-xl mb-4">Kasabay ng makabagong teknolohiya mula sa Kiwi Digital, inilunsad ang mga hakbang upang mapataas ang antas at kalidad ng ani ng mga lokal na magsasaka ngayong taon.</p>
+            <div class="d-flex align-items-center gap-3 fs-7 text-white-50">
+              <span class="text-white"><i class="bi bi-person text-kiwi-green me-1"></i> Ni Juan Dela Cruz</span>
+              <span>•</span>
+              <span><i class="bi bi-clock me-1"></i> 10 min ang nakalipas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. SIDEBAR SECONDARY STORY (Framed in rich Gold Accent border) -->
+      <div class="col-lg-4 col-md-6">
+        <div class="bento-card bg-white p-4 h-100 d-flex flex-column justify-content-between shadow-sm border-top-gold">
+          <div class="d-flex justify-content-between align-items-start">
+            <span class="badge-pill badge-gold">Kultura at Turismo</span>
+            <a href="#" class="arrow-diagonal-btn arrow-tech"><i class="bi bi-arrow-up-right"></i></a>
+          </div>
+          <div class="mt-4">
+            <div class="story-img-placeholder mb-3 rounded-4 bg-kiwi-gradient-mock"></div>
+            <h4 class="fw-bold tracking-tight text-tech font-serif hover-text-green">Lipa City, naghanda para sa taunang pagdiriwang ng Eco-Festival</h4>
+            <p class="text-muted fs-7 mt-2">Inaasahan ang pagdagsa ng mga turista kasunod ng pagbubukas ng mga bagong eco-tourism corridors malapit sa lawa.</p>
+          </div>
+          <div class="fs-7 text-muted border-top pt-3 mt-3 d-flex justify-content-between align-items-center">
+            <span><i class="bi bi-calendar3 text-gold me-1"></i> Balitang Lokal</span>
+            <span class="text-kiwi-green fw-bold fs-8">Magbasa pa →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. BOTTOM LEFT STORY: Critical Alerts (Using the Core Red-Orange accent colour) -->
+      <div class="col-lg-4 col-md-6">
+        <div class="bento-card bg-white p-4 shadow-sm h-100 d-flex flex-column justify-content-between border-top-red">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h6 class="fw-bold mb-0 text-red"><i class="bi bi-shield-lightning-fill me-2"></i>Aktwal na Alerto</h6>
+            <i class="bi bi-three-dots text-muted pointer"></i>
+          </div>
+          
+          <div class="alert-list-feed flex-grow-1 my-2">
+            <div class="alert-item pb-3 mb-3 border-bottom">
+              <span class="badge bg-danger-subtle text-danger rounded-pill fs-9 mb-1">Trapiko</span>
+              <h6 class="fw-semibold mb-1 text-tech">Mabagal na daloy ng sasakyan sa Star Tollway</h6>
+              <small class="text-muted">Dahil sa isinasagawang pagkukumpuni ng kalsada.</small>
+            </div>
+            <div class="alert-item">
+              <span class="badge bg-warning-subtle text-warning-emphasis rounded-pill fs-9 mb-1">Panahon</span>
+              <h6 class="fw-semibold mb-1 text-tech">Babala ng localized thunderstorms ngayong hapon</h6>
+              <small class="text-muted">Mag-ingat sa mga biglaang pagbaha sa mabababang lugar.</small>
+            </div>
+          </div>
+
+          <a href="#" class="btn btn-kiwi-red w-100 rounded-pill fs-7 fw-bold py-2 text-white">Tingnan ang Lahat ng Alerto</a>
+        </div>
+      </div>
+
+      <!-- 4. BOTTOM RIGHT STORIES: 2-Column Article Array featuring Gold and Green Category Caps -->
+      <div class="col-lg-8 col-md-12">
+        <div class="bento-card bg-white p-4 shadow-sm h-100 border-top-green">
+          <h5 class="fw-bold mb-4 font-serif text-tech border-bottom pb-2">Mga Iba Pang Balita</h5>
+          
+          <div class="row g-4">
+            <div class="col-md-6 border-end-md">
+              <article class="sub-article">
+                <span class="text-gold fw-bold fs-8 tracking-wider uppercase d-block mb-1"><i class="bi bi-brightness-high-fill me-1"></i>Negosyo</span>
+                <h5 class="fw-bold text-tech font-serif hover-text-gold">Boutique cafes malapit sa Taal Ridge, dumarami ang kliyente</h5>
+                <p class="text-muted fs-7 my-2">Ang mga tampok na barako coffee blends ang siyang umaakit sa mga weekend travelers mula sa karatig-bayan.</p>
+                <span class="fs-8 text-muted">2 oras ang nakalipas</span>
+              </article>
+            </div>
+            
+            <div class="col-md-6">
+              <article class="sub-article">
+                <span class="text-green fw-bold fs-8 tracking-wider uppercase d-block mb-1"><i class="bi bi-cpu-fill me-1"></i>Edukasyon</span>
+                <h5 class="fw-bold text-tech font-serif hover-text-green">Digital automation programs, ipapatupad sa mga paaralang pampubliko</h5>
+                <p class="text-muted fs-7 my-2">Layunin ng bagong proyekto na ihanda ang mga mag-aaral sa modernong software engineering frameworks.</p>
+                <span class="fs-8 text-muted">4 na oras ang nakalipas</span>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
