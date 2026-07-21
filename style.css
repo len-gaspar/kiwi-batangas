@@ -360,5 +360,95 @@ footer {
   color: #ffffff !important;
 }
 
+/* Paste at the end of style.css */
+
+.search-box-wrapper {
+  position: relative;
+  width: 280px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.search-box-wrapper:focus-within {
+  width: 310px;
+}
+
+.search-input-modern {
+  height: 40px;
+  padding-left: 1.15rem !important;
+  padding-right: 3rem !important;
+  font-size: 0.85rem;
+  background-color: #f6f8f6;
+  border: 1.5px solid #d0e0d2;
+  color: var(--tech-dark, #121c17);
+  box-shadow: none;
+  transition: all 0.25s ease-in-out;
+}
+
+.search-input-modern::placeholder {
+  color: #78907a;
+  font-weight: 400;
+}
+
+/* Overrides the blue border with Kiwi green when clicked */
+.search-input-modern:focus,
+.search-input-modern:focus-visible {
+  background-color: #ffffff !important;
+  border-color: #1e5a26 !important;
+  box-shadow: 0 0 0 0.25rem rgba(30, 90, 38, 0.18) !important;
+  outline: none !important;
+}
+
+.search-trigger-btn {
+  width: 32px;
+  height: 32px;
+  right: 4px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  background-color: #1e5a26 !important;
+  border: none !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(30, 90, 38, 0.25);
+  transition: all 0.2s ease-in-out;
+}
+
+.search-trigger-btn:hover {
+  background-color: #38a13a !important;
+  transform: translateY(-50%) scale(1.05) !important;
+  box-shadow: 0 4px 10px rgba(56, 161, 58, 0.35);
+}
+
+.search-trigger-btn:active {
+  transform: translateY(-50%) scale(0.95) !important;
+}
+
+/* ==========================================================================
+   ADVERTISEMENT CARD STYLES
+   ========================================================================== */
+.ad-box-card {
+  border: 1px solid rgba(0, 0, 0, 0.08) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ad-box-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08) !important;
+}
+
+.ad-img-wrapper {
+  border-radius: 8px;
+}
+
+.ad-banner-img {
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.ad-box-card:hover .ad-banner-img {
+  transform: scale(1.02);
+}
+
 
 

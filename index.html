@@ -69,25 +69,29 @@
       </div>
 
       <!-- Right Action & Expandable Search Bar -->
+<!-- Right Action & Redesigned Search Bar -->
 <div class="d-flex align-items-center gap-2">
   
-  <!-- Expandable Search Container -->
-  <div class="search-box-wrapper position-relative" id="searchWrapper">
-    <input 
-      type="text" 
-      class="form-control search-input rounded-pill pe-5 ps-3 fs-9" 
-      id="searchInput" 
-      placeholder="Maghanap ng balita, paksa, o kwento..." 
-      aria-label="Search news"
-    >
-    <button 
-      class="btn btn-kiwi-green rounded-circle p-2.5 text-white hover-scale position-absolute end-0 top-0 h-100 search-trigger-btn" 
-      id="searchBtn"
-      type="button"
-      title="Search"
-    >
-      <i class="bi bi-search"></i>
-    </button>
+  <!-- Redesigned Search Container -->
+  <div class="search-box-wrapper" id="searchWrapper">
+    <div class="position-relative d-flex align-items-center">
+      <input 
+        type="text" 
+        class="form-control search-input-modern rounded-pill" 
+        id="searchInput" 
+        placeholder="Maghanap ng balita, paksa..." 
+        aria-label="Search news"
+        autocomplete="off"
+      >
+      <button 
+        class="btn rounded-circle text-white search-trigger-btn position-absolute" 
+        id="searchBtn"
+        type="button"
+        title="Search"
+      >
+        <i class="bi bi-search fs-8"></i>
+      </button>
+    </div>
   </div>
 
   <!-- Mobile Navigation Toggle Button -->
@@ -194,9 +198,20 @@
         </div>
       </div>
 
-      <!-- 3. RIGHT COLUMN: FEATURED CARD ON TOP, PINAKAMAINIT BELOW -->
+     <!-- 3. RIGHT COLUMN: FEATURED CARD, ADVERTISEMENT, & PINAKAMAINIT -->
       <div class="col-lg-3 col-md-6 d-flex flex-column gap-3">
         
+        <!-- NEW: ADVERTISEMENT BOX -->
+        <div class="bento-card bg-white p-2 shadow-sm text-center border-0 overflow-hidden ad-box-card">
+          <div class="d-flex justify-content-between align-items-center px-2 py-1 mb-1">
+            <span class="badge bg-secondary-subtle text-secondary fs-9 fw-bold text-uppercase">Advertisement</span>
+            <small class="text-muted fs-9">Sponsored</small>
+          </div>
+          <a href="#" class="d-block overflow-hidden rounded-3 position-relative ad-img-wrapper">
+            <img src="images.jpg" alt="McBurgerWorld Promo" class="img-fluid w-100 ad-banner-img">
+          </a>
+        </div>
+
         <!-- TOP CARD: FEATURED HEADLINE CARD -->
         <div class="bento-card bg-white p-3 shadow-sm border-start-kiwi">
           <div class="d-flex align-items-center gap-2 mb-2">
@@ -212,6 +227,8 @@
           </a>
           <small class="text-muted fs-9"><i class="bi bi-geo-alt-fill text-kiwi-green me-1"></i>Lipa City &bull; Agri-Tech Update</small>
         </div>
+
+       
 
         <!-- BOTTOM CARD: PINAKAMAINIT / TOP READS -->
         <div class="bento-card card-gradient-sidebar p-3 shadow-sm flex-grow-1 border-top-tech d-flex flex-column">
