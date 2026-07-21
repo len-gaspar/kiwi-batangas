@@ -99,10 +99,12 @@ body {
   border-left: 5px solid var(--kiwi-green) !important;
 }
 
-/* --- BENTO CARDS --- */
+/* --- BENTO CARDS (Auto height, no extra bottom spacing) --- */
 .bento-card {
-  border-radius: 1rem;
+  border-radius: 0.75rem;
   border: 1px solid var(--border-color);
+  background-color: #ffffff;
+  height: auto !important; /* Prevents cards from stretching unnaturally */
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -209,8 +211,6 @@ body {
 .fs-8 { font-size: 0.825rem; }
 .fs-9 { font-size: 0.75rem; }
 
-
-
 /* --- RIGHT-TO-LEFT CONTINUOUS MARQUEE TICKER --- */
 .marquee-wrapper {
   mask-image: linear-gradient(to right, transparent, black 2%, black 98%, transparent);
@@ -222,13 +222,12 @@ body {
   animation: marquee-scroll 25s linear infinite;
 }
 
-/* Pause animation when user hovers over news */
 .just-in-strip:hover .marquee-track {
   animation-play-state: paused;
 }
 
 .marquee-content {
-  font-size: 0.825rem; /* fs-8 */
+  font-size: 0.825rem;
   color: rgba(255, 255, 255, 0.9);
 }
 
@@ -237,16 +236,10 @@ body {
   font-size: 1.1rem;
 }
 
-/* Keyframes for seamless right-to-left movement */
 @keyframes marquee-scroll {
-  0% {
-    transform: translateX(0%);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
 }
-
 
 /* --- TOP INFO BAR TIME DISPLAY --- */
 #ph-date-time {
@@ -259,23 +252,20 @@ body {
   font-size: 0.78rem;
 }
 
-
 /* ==========================================================================
-   KIWI BRAND COLOR PALETTE & FIXES
+   KIWI BRAND COLOR PALETTE
    ========================================================================== */
 
 :root {
-  /* Core Brand Colors */
-  --kiwi-bark-dark: #1e261b;      /* Dark fuzzy kiwi skin (Backgrounds/Headers) */
-  --kiwi-bark-deep: #131a11;      /* Deep dark background */
-  --kiwi-pulp-emerald: #1e5a26;  /* Deep Emerald Green (Pulp) */
-  --kiwi-green-bright: #38a13a;  /* Bright Emerald Green (Accents/Icons) */
-  --kiwi-zest-flesh: #a3d922;    /* Vibrant Golden Zest / Flesh Green */
-  --kiwi-zest-bright: #c2f038;   /* High-visibility highlight text */
-  --kiwi-seed-black: #111410;    /* Seed black accent */
+  --kiwi-bark-dark: #1e261b;
+  --kiwi-bark-deep: #131a11;
+  --kiwi-pulp-emerald: #1e5a26;
+  --kiwi-green-bright: #38a13a;
+  --kiwi-zest-flesh: #a3d922;
+  --kiwi-zest-bright: #c2f038;
+  --kiwi-seed-black: #111410;
 }
 
-/* --- Dark Gradient Utility --- */
 .kiwi-dark-gradient {
   background: linear-gradient(135deg, var(--kiwi-bark-deep) 0%, var(--kiwi-bark-dark) 100%) !important;
 }
@@ -284,30 +274,17 @@ body {
   background: linear-gradient(135deg, var(--kiwi-zest-flesh) 0%, var(--kiwi-zest-bright) 100%) !important;
 }
 
-/* --- Text Color Fixes --- */
-.text-kiwi-dark {
-  color: var(--kiwi-bark-dark) !important;
-}
+.text-kiwi-dark { color: var(--kiwi-bark-dark) !important; }
+.text-kiwi-bright { color: var(--kiwi-green-bright) !important; }
+.text-kiwi-zest { color: var(--kiwi-zest-bright) !important; }
 
-.text-kiwi-bright {
-  color: var(--kiwi-green-bright) !important;
-}
-
-.text-kiwi-zest {
-  color: var(--kiwi-zest-bright) !important;
-}
-
-/* --- Footer & Top Bar Adjustments --- */
 footer {
   background: linear-gradient(180deg, var(--kiwi-bark-dark) 0%, var(--kiwi-bark-deep) 100%) !important;
   border-top: 3px solid var(--kiwi-green-bright) !important;
 }
 
-.border-kiwi-bright {
-  border-color: var(--kiwi-green-bright) !important;
-}
+.border-kiwi-bright { border-color: var(--kiwi-green-bright) !important; }
 
-/* Footer Link Hover States */
 .footer-links a {
   color: rgba(255, 255, 255, 0.7) !important;
   transition: all 0.2s ease-in-out;
@@ -320,7 +297,6 @@ footer {
   padding-left: 4px;
 }
 
-/* Social Icon Hover Button */
 .social-icon {
   width: 34px;
   height: 34px;
@@ -342,7 +318,6 @@ footer {
   box-shadow: 0 4px 10px rgba(56, 161, 58, 0.3);
 }
 
-/* Navigation & Button Accents */
 .btn-kiwi-green {
   background-color: var(--kiwi-pulp-emerald);
   border-color: var(--kiwi-pulp-emerald);
@@ -359,8 +334,6 @@ footer {
   background-color: var(--kiwi-pulp-emerald) !important;
   color: #ffffff !important;
 }
-
-/* Paste at the end of style.css */
 
 .search-box-wrapper {
   position: relative;
@@ -389,7 +362,6 @@ footer {
   font-weight: 400;
 }
 
-/* Overrides the blue border with Kiwi green when clicked */
 .search-input-modern:focus,
 .search-input-modern:focus-visible {
   background-color: #ffffff !important;
@@ -448,34 +420,4 @@ footer {
 
 .ad-box-card:hover .ad-banner-img {
   transform: scale(1.02);
-}
-
-
-
-/* --- SIDEBAR ADVERTISEMENT STYLES --- */
-.ad-sidebar-card {
-  background-color: #ffffff;
-  border-top: 4px solid var(--kiwi-pulp-emerald) !important;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.ad-sidebar-card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08) !important;
-}
-
-.ad-image-container {
-  height: 160px;
-  width: 100%;
-}
-
-.ad-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.3s ease;
-}
-
-.ad-sidebar-card:hover .ad-img {
-  transform: scale(1.05);
 }
