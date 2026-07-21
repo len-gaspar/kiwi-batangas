@@ -362,3 +362,30 @@ footer {
 
 
 
+/* --- SIDEBAR ADVERTISEMENT STYLES --- */
+.ad-sidebar-card {
+  background-color: #ffffff;
+  border-top: 4px solid var(--kiwi-pulp-emerald) !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ad-sidebar-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.ad-image-container {
+  height: 160px;
+  width: 100%;
+}
+
+.ad-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.ad-sidebar-card:hover .ad-img {
+  transform: scale(1.05);
+}

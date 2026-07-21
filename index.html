@@ -18,32 +18,32 @@
   <header class="fixed-top shadow-sm bg-white">
     
     <!-- Top Info Bar with Real-Time Philippine Time & USD to PHP Exchange Rate -->
-<div class="top-info-bar kiwi-dark-gradient text-white-50 py-1 px-4 fs-9 d-none d-md-block">
-  <div class="news-wrapper d-flex justify-content-between align-items-center">
-    
-    <!-- Left: Date, Time & Weather -->
-    <div class="d-flex align-items-center gap-3">
-      <span>
-        <i class="bi bi-clock-history me-1 text-kiwi-zest"></i>
-        <span id="ph-date-time">Martes, Hulyo 21, 2026 | --:--:-- -- PH Standard Time</span>
-      </span>
-      <span class="vertical-divider-light"></span>
-      <span><i class="bi bi-cloud-sun me-1 text-kiwi-zest"></i> Santo Tomas -10°C</span>
-    </div>
+    <div class="top-info-bar kiwi-dark-gradient text-white-50 py-1 px-4 fs-9 d-none d-md-block">
+      <div class="news-wrapper d-flex justify-content-between align-items-center">
+        
+        <!-- Left: Date, Time & Weather -->
+        <div class="d-flex align-items-center gap-3">
+          <span>
+            <i class="bi bi-clock-history me-1 text-kiwi-zest"></i>
+            <span id="ph-date-time">Martes, Hulyo 21, 2026 | --:--:-- -- PH Standard Time</span>
+          </span>
+          <span class="vertical-divider-light"></span>
+          <span><i class="bi bi-cloud-sun me-1 text-kiwi-zest"></i> Santo Tomas -10°C</span>
+        </div>
 
-    <!-- Right: USD/PHP Exchange Rate & Livestream -->
-    <div class="d-flex align-items-center gap-3">
-      <span class="text-white fw-semibold">
-        <i class="bi bi-currency-exchange me-1 text-kiwi-bright"></i> USD/PHP: ₱61.73 (+0.09%)
-      </span>
-      <span class="vertical-divider-light"></span>
-      <a href="#" class="text-white-50 text-decoration-none hover-text-white">
-        Livestream <i class="bi bi-record-fill text-danger fs-9 ms-1"></i>
-      </a>
-    </div>
+        <!-- Right: USD/PHP Exchange Rate & Livestream -->
+        <div class="d-flex align-items-center gap-3">
+          <span class="text-white fw-semibold">
+            <i class="bi bi-currency-exchange me-1 text-kiwi-bright"></i> USD/PHP: ₱61.73 (+0.09%)
+          </span>
+          <span class="vertical-divider-light"></span>
+          <a href="#" class="text-white-50 text-decoration-none hover-text-white">
+            Livestream <i class="bi bi-record-fill text-danger fs-9 ms-1"></i>
+          </a>
+        </div>
 
-  </div>
-</div>
+      </div>
+    </div>
 
     <!-- Main Navigation Bar -->
     <div class="d-flex justify-content-between align-items-center px-4 py-2.5 navbar-custom-border news-wrapper position-relative mt-2 mb-2">
@@ -51,10 +51,8 @@
         <div class="logo-wrapper">
           <img src="logo.jpg" alt="Kiwi Digital Tech Inc. Logo" class="brand-logo-img">
         </div>
-        <!-- <div class="vertical-divider d-none d-sm-block"></div> -->
         <div class="d-none d-sm-block">
           <h4 class="brand-title mb-0 fw-bold tracking-tight text-kiwi-dark">Kiwi Batangas</h4>
-          <!-- <small class="text-muted fs-8 fw-semibold">Digital News Portal</small> -->
         </div>
       </div>
       
@@ -69,32 +67,29 @@
       </div>
 
       <!-- Right Action & Expandable Search Bar -->
-<div class="d-flex align-items-center gap-2">
-  
-  <!-- Expandable Search Container -->
-  <div class="search-box-wrapper position-relative" id="searchWrapper">
-    <input 
-      type="text" 
-      class="form-control search-input rounded-pill pe-5 ps-3 fs-9" 
-      id="searchInput" 
-      placeholder="Maghanap ng balita, paksa, o kwento..." 
-      aria-label="Search news"
-    >
-    <button 
-      class="btn btn-kiwi-green rounded-circle p-2.5 text-white hover-scale position-absolute end-0 top-0 h-100 search-trigger-btn" 
-      id="searchBtn"
-      type="button"
-      title="Search"
-    >
-      <i class="bi bi-search"></i>
-    </button>
-  </div>
+      <div class="d-flex align-items-center gap-2">
+        <div class="search-box-wrapper position-relative" id="searchWrapper">
+          <input 
+            type="text" 
+            class="form-control search-input rounded-pill pe-5 ps-3 fs-9" 
+            id="searchInput" 
+            placeholder="Maghanap ng balita, paksa, o kwento..." 
+            aria-label="Search news"
+          >
+          <button 
+            class="btn btn-kiwi-green rounded-circle p-2.5 text-white hover-scale position-absolute end-0 top-0 h-100 search-trigger-btn" 
+            id="searchBtn"
+            type="button"
+            title="Search"
+          >
+            <i class="bi bi-search"></i>
+          </button>
+        </div>
 
-  <!-- Mobile Navigation Toggle Button -->
-  <button class="btn btn-light rounded-circle p-2.5 d-lg-none hover-scale" type="button" data-bs-toggle="collapse" data-bs-target="#kiwiNav">
-    <i class="bi bi-list"></i>
-  </button>
-</div>
+        <button class="btn btn-light rounded-circle p-2.5 d-lg-none hover-scale" type="button" data-bs-toggle="collapse" data-bs-target="#kiwiNav">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -135,70 +130,14 @@
       </div>
     </div>
 
-    <!-- MAIN TOP STORIES GRID -->
-    <div class="row g-4">
+    <!-- RESTRUCTURED MAIN TOP STORIES GRID -->
+    <div class="row g-4 align-items-start">
       
-      <!-- 1. LEFT COLUMN: Hero Story -->
-      <div class="col-lg-6 col-md-12">
-        <div class="bento-card card-gradient-hero p-3 h-100 shadow-sm border-top-green d-flex flex-column justify-content-between position-relative overflow-hidden">
-          <div>
-            <div class="img-zoom-container story-img-hero mb-3 rounded-4 position-relative overflow-hidden">
-              <img src="allen.jpg" alt="News Image" class="zoom-img">
-              <div class="img-gradient-overlay"></div>
-              <span class="badge-pill bg-kiwi-red-gradient text-white position-absolute top-1 start-0 m-3 shadow-sm">Pangunahing Balita</span>
-            </div>
-            
-            <h1 class="fw-bold font-serif text-tech tracking-tight fs-3 hover-text-green transition-fast">
-              Tatlong Magkakaibigan ang Inaresto sa Lipa City dahil sa Pagiging Maldita.
-            </h1>
-            <p class="text-muted fs-7 mt-2">
-              Kasabay ng pagpapatuloy ng pagdinig, inutusan ng komite ang mga kinauukulang institusyon na ilabas ang mga dokumento hinggil sa isyu.
-            </p>
-          </div>
-          
-          <div class="fs-8 text-muted border-top pt-3 mt-3 d-flex justify-content-between align-items-center">
-            <span><i class="bi bi-person text-kiwi-green me-1"></i> Ni News Team</span>
-            <span><i class="bi bi-clock me-1"></i> 15 minuto ang nakalipas</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- 2. MIDDLE COLUMN: Stacked Sub-Stories -->
-      <div class="col-lg-3 col-md-6">
-        <div class="d-flex flex-column gap-4 h-100">
-          
-          <div class="bento-card bg-white p-3 shadow-sm border-top-gold flex-grow-1 d-flex flex-column justify-content-between">
-            <div>
-              <div class="img-zoom-container story-img-sm mb-2 rounded-3 overflow-hidden position-relative">
-                <img src="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1000&q=80" alt="AFP Chief" class="zoom-img">
-                <div class="img-gradient-overlay"></div>
-              </div>
-              <span class="text-gold fw-bold fs-9 uppercase tracking-wider">Militar at Depensa</span>
-              <h6 class="fw-bold text-tech font-serif mt-1 mb-2 hover-text-gold transition-fast">Antonio Nafarrete is new AFP chief, vows strict modernization</h6>
-            </div>
-            <span class="fs-9 text-muted"><i class="bi bi-clock me-1"></i> 1 oras ang nakalipas</span>
-          </div>
-
-          <div class="bento-card bg-white p-3 shadow-sm border-top-red flex-grow-1 d-flex flex-column justify-content-between">
-            <div>
-              <div class="img-zoom-container story-img-sm mb-2 rounded-3 overflow-hidden position-relative">
-                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80" alt="Gala Event" class="zoom-img">
-                <div class="img-gradient-overlay"></div>
-              </div>
-              <span class="text-red fw-bold fs-9 uppercase tracking-wider">Showbiz at Kultura</span>
-              <h6 class="fw-bold text-tech font-serif mt-1 mb-2 hover-text-red transition-fast">Celebrities grace the annual charity gala in Manila</h6>
-            </div>
-            <span class="fs-9 text-muted"><i class="bi bi-clock me-1"></i> 3 oras ang nakalipas</span>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- 3. RIGHT COLUMN: FEATURED CARD ON TOP, PINAKAMAINIT BELOW -->
-      <div class="col-lg-3 col-md-6 d-flex flex-column gap-3">
+      <!-- LEFT MAIN SECTION (FEATURED ON TOP, OTHER NEWS BELOW) -->
+      <div class="col-lg-8 col-md-12 d-flex flex-column gap-4">
         
-        <!-- TOP CARD: FEATURED HEADLINE CARD -->
-        <div class="bento-card bg-white p-3 shadow-sm border-start-kiwi">
+        <!-- 1. FEATURED CARD (LEFT SIDE OF ADVERTISEMENT) -->
+        <div class="bento-card bg-white p-3 shadow-sm border-start-kiwi" style="height: auto;">
           <div class="d-flex align-items-center gap-2 mb-2">
             <span class="badge bg-kiwi-red-gradient text-white rounded-pill px-2.5 py-1 fs-9 fw-bold uppercase tracking-wider text-nowrap">
               <i class="bi bi-lightning-charge-fill me-1"></i> Featured
@@ -206,21 +145,105 @@
             <small class="text-muted fs-9 ms-auto">Headlines</small>
           </div>
           <a href="#" class="text-decoration-none">
-            <p class="fw-bold fs-8 text-tech mb-1 hover-text-green transition-fast">
+            <h5 class="fw-bold font-serif text-tech mb-2 hover-text-green transition-fast">
               Escudero: Marcoleta says he can vote in impeachment trial while detained
-            </p>
+            </h5>
           </a>
+          <p class="text-muted fs-8 mb-2">
+            Nilinaw ng Pamunuan ng Senado ang mga regulasyon ukol sa pagboto ng mga kinatawan na kasalukuyang nasa ilalim ng kustodiya.
+          </p>
           <small class="text-muted fs-9"><i class="bi bi-geo-alt-fill text-kiwi-green me-1"></i>Lipa City &bull; Agri-Tech Update</small>
         </div>
 
-        <!-- BOTTOM CARD: PINAKAMAINIT / TOP READS -->
-        <div class="bento-card card-gradient-sidebar p-3 shadow-sm flex-grow-1 border-top-tech d-flex flex-column">
+        <!-- 2. OTHER NEWS (HERO STORY & STACKED SUB-STORIES BELOW FEATURED) -->
+        <div class="row g-4 align-items-start">
+          
+          <!-- Hero Story -->
+          <div class="col-md-7">
+            <div class="bento-card card-gradient-hero p-3 shadow-sm border-top-green d-flex flex-column justify-content-between position-relative overflow-hidden" style="height: auto;">
+              <div>
+                <div class="img-zoom-container story-img-hero mb-3 rounded-4 position-relative overflow-hidden">
+                  <img src="allen.jpg" alt="News Image" class="zoom-img">
+                  <div class="img-gradient-overlay"></div>
+                  <span class="badge-pill bg-kiwi-red-gradient text-white position-absolute top-1 start-0 m-3 shadow-sm">Pangunahing Balita</span>
+                </div>
+                
+                <h1 class="fw-bold font-serif text-tech tracking-tight fs-4 hover-text-green transition-fast">
+                  Tatlong Magkakaibigan ang Inaresto sa Lipa City dahil sa Pagiging Maldita.
+                </h1>
+                <p class="text-muted fs-8 mt-2">
+                  Kasabay ng pagpapatuloy ng pagdinig, inutusan ng komite ang mga kinauukulang institusyon na ilabas ang mga dokumento hinggil sa isyu.
+                </p>
+              </div>
+              
+              <div class="fs-9 text-muted border-top pt-3 mt-3 d-flex justify-content-between align-items-center">
+                <span><i class="bi bi-person text-kiwi-green me-1"></i> Ni News Team</span>
+                <span><i class="bi bi-clock me-1"></i> 15 minuto ang nakalipas</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stacked Sub-Stories -->
+          <div class="col-md-5 d-flex flex-column gap-3">
+            
+            <div class="bento-card bg-white p-3 shadow-sm border-top-gold d-flex flex-column justify-content-between" style="height: auto;">
+              <div>
+                <div class="img-zoom-container story-img-sm mb-2 rounded-3 overflow-hidden position-relative">
+                  <img src="https://images.unsplash.com/photo-1541872703-74c5e44368f9?auto=format&fit=crop&w=1000&q=80" alt="AFP Chief" class="zoom-img">
+                  <div class="img-gradient-overlay"></div>
+                </div>
+                <span class="text-gold fw-bold fs-9 uppercase tracking-wider">Militar at Depensa</span>
+                <h6 class="fw-bold text-tech font-serif mt-1 mb-2 hover-text-gold transition-fast">Antonio Nafarrete is new AFP chief, vows strict modernization</h6>
+              </div>
+              <span class="fs-9 text-muted"><i class="bi bi-clock me-1"></i> 1 oras ang nakalipas</span>
+            </div>
+
+            <div class="bento-card bg-white p-3 shadow-sm border-top-red d-flex flex-column justify-content-between" style="height: auto;">
+              <div>
+                <div class="img-zoom-container story-img-sm mb-2 rounded-3 overflow-hidden position-relative">
+                  <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80" alt="Gala Event" class="zoom-img">
+                  <div class="img-gradient-overlay"></div>
+                </div>
+                <span class="text-red fw-bold fs-9 uppercase tracking-wider">Showbiz at Kultura</span>
+                <h6 class="fw-bold text-tech font-serif mt-1 mb-2 hover-text-red transition-fast">Celebrities grace the annual charity gala in Manila</h6>
+              </div>
+              <span class="fs-9 text-muted"><i class="bi bi-clock me-1"></i> 3 oras ang nakalipas</span>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDEBAR SECTION (ADS ALWAYS TOP RIGHT, TOP READS BELOW ADS) -->
+      <div class="col-lg-4 col-md-12 d-flex flex-column gap-4">
+        
+        <!-- 1. ADVERTISEMENT CARD (ALWAYS TOP RIGHT) -->
+        <div class="bento-card ad-sidebar-card bg-white p-3 shadow-sm border-top-green" style="height: auto;">
+          <div class="d-flex align-items-center justify-content-between mb-2">
+            <span class="badge bg-light text-muted border text-uppercase tracking-wider fs-9 fw-normal">Patalastas</span>
+            <i class="bi bi-info-circle text-muted fs-9" title="Sponsored Content"></i>
+          </div>
+          <div class="img-zoom-container mb-2 rounded-3 overflow-hidden" style="aspect-ratio: 16/9;">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80" alt="Kapeng Barako" class="zoom-img w-100 h-100 object-fit-cover">
+          </div>
+          <span class="badge kiwi-zest-gradient text-dark fw-bold fs-9 mb-1">Lipa City Exclusive</span>
+          <h6 class="fw-bold text-tech mb-1 font-serif fs-8">Authentic Kapeng Barako Direct from Farmers</h6>
+          <p class="text-muted fs-9 mb-2">Tikman ang tunay na sarap ng Batangas blend. Order online today with free delivery!</p>
+          <a href="#" class="btn btn-kiwi-green w-100 rounded-pill btn-sm text-white fw-semibold hover-scale fs-9 py-1.5">
+            Bumili Ngayon <i class="bi bi-box-arrow-up-right ms-1"></i>
+          </a>
+        </div>
+
+        <!-- 2. PINAKAMAINIT / TOP READS (ALWAYS BELOW ADS) -->
+        <div class="bento-card card-gradient-sidebar p-3 shadow-sm border-top-tech d-flex flex-column" style="height: auto;">
           <div class="border-bottom pb-2 mb-3 d-flex justify-content-between align-items-center">
             <h6 class="fw-bold font-serif text-tech mb-0"><i class="bi bi-fire text-danger me-1.5"></i>PINAKAMAINIT</h6>
             <span class="badge bg-light text-muted border fs-9">Top Reads</span>
           </div>
 
-          <div class="sidebar-feed d-flex flex-column gap-2.5 flex-grow-1">
+          <div class="sidebar-feed d-flex flex-column gap-2.5">
             <div class="sidebar-item pb-2 border-bottom hover-lift d-flex gap-2 align-items-start">
               <span class="trending-rank-num">1</span>
               <div>
@@ -249,7 +272,7 @@
             </div>
           </div>
 
-          <a href="#" class="btn btn-outline-kiwi w-100 rounded-pill fs-8 fw-bold mt-2 py-1.5 text-center transition-fast">Tingnan ang Lahat</a>
+          <a href="#" class="btn btn-outline-kiwi w-100 rounded-pill fs-8 fw-bold mt-3 py-1.5 text-center transition-fast">Tingnan ang Lahat</a>
         </div>
 
       </div>
@@ -426,7 +449,6 @@
     </div>
   </footer>
 
-
   <script>
     function updatePhilippineTime() {
       const timeContainer = document.getElementById('ph-date-time');
@@ -445,12 +467,10 @@
       };
 
       const now = new Date();
-      // Formats date into Philippine Standard Time (PST/GMT+8)
       const formatter = new Intl.DateTimeFormat('en-PH', options);
       timeContainer.textContent = `${formatter.format(now)} PST`;
     }
 
-    // Run clock immediately and refresh every 1 second
     updatePhilippineTime();
     setInterval(updatePhilippineTime, 1000);
   </script>
