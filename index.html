@@ -17,100 +17,102 @@
   <!-- FIXED TOP NAVIGATION & UTILITY BAR -->
   <header class="fixed-top shadow-sm bg-white">
     
-    <!-- Top Info Bar -->
-    <div class="top-info-bar bg-tech-dark text-white-50 py-1 px-4 fs-9 d-none d-md-block">
-      <div class="news-wrapper d-flex justify-content-between align-items-center">
-        <div class="d-flex align-items-center gap-3">
-          <span><i class="bi bi-calendar3 me-1 text-kiwi-green"></i> Martes, Hulyo 21, 2026</span>
-          <span class="vertical-divider-light"></span>
-          <span><i class="bi bi-cloud-sun me-1 text-warning"></i> Santo Tomas -10°C</span>
-        </div>
-        <div class="d-flex align-items-center gap-3">
-          <span class="text-white fw-semibold"><i class="bi bi-graph-up-arrow me-1 text-kiwi-green"></i> PSEi: 6,850.40 (+0.45%)</span>
-          <span class="vertical-divider-light"></span>
-          <a href="#" class="text-white-50 text-decoration-none hover-text-white">Livestream <i class="bi bi-record-fill text-danger fs-9 ms-1"></i></a>
-        </div>
-      </div>
+    <!-- Top Info Bar with Real-Time Philippine Time & USD to PHP Exchange Rate -->
+<div class="top-info-bar kiwi-dark-gradient text-white-50 py-1 px-4 fs-9 d-none d-md-block">
+  <div class="news-wrapper d-flex justify-content-between align-items-center">
+    
+    <!-- Left: Date, Time & Weather -->
+    <div class="d-flex align-items-center gap-3">
+      <span>
+        <i class="bi bi-clock-history me-1 text-kiwi-zest"></i>
+        <span id="ph-date-time">Martes, Hulyo 21, 2026 | --:--:-- -- PH Standard Time</span>
+      </span>
+      <span class="vertical-divider-light"></span>
+      <span><i class="bi bi-cloud-sun me-1 text-kiwi-zest"></i> Lipa City 29°C</span>
     </div>
+
+    <!-- Right: USD/PHP Exchange Rate & Livestream -->
+    <div class="d-flex align-items-center gap-3">
+      <span class="text-white fw-semibold">
+        <i class="bi bi-currency-exchange me-1 text-kiwi-bright"></i> USD/PHP: ₱61.73 (+0.09%)
+      </span>
+      <span class="vertical-divider-light"></span>
+      <a href="#" class="text-white-50 text-decoration-none hover-text-white">
+        Livestream <i class="bi bi-record-fill text-danger fs-9 ms-1"></i>
+      </a>
+    </div>
+
+  </div>
+</div>
 
     <!-- Main Navigation Bar -->
     <div class="d-flex justify-content-between align-items-center px-4 py-2.5 navbar-custom-border news-wrapper position-relative">
-      
-      <!-- Brand Logo & Identification -->
-      <div class="d-flex align-items-center gap-3 mt-2 mb-2">
+      <div class="d-flex align-items-center gap-3">
         <div class="logo-wrapper">
           <img src="logo.jpg" alt="Kiwi Digital Tech Inc. Logo" class="brand-logo-img">
         </div>
-        <!-- <div class="vertical-divider d-none d-sm-block"></div> -->
+        <div class="vertical-divider d-none d-sm-block"></div>
         <div class="d-none d-sm-block">
-          <h4 class="brand-title mb-0 fw-bold tracking-tight text-tech">Kiwi Batangas</h4>
-          <!-- <small class="text-muted fs-8 fw-semibold">Digital News Portal</small> -->
+          <h4 class="brand-title mb-0 fw-bold tracking-tight text-kiwi-dark">Kiwi Batangas</h4>
+          <small class="text-muted fs-8 fw-semibold">Digital News Portal</small>
         </div>
       </div>
       
-      <!-- Collapsible Navigation Links -->
       <div class="collapse d-lg-flex mobile-menu-dropdown" id="kiwiNav">
         <nav class="d-flex flex-column flex-lg-row gap-1 bg-light p-2 p-lg-1 rounded-4 rounded-lg-pill mt-2 mt-lg-0">
           <a href="#" class="nav-pill-btn active">Mga Balita</a>
           <a href="#" class="nav-pill-btn">Agrikultura</a>
           <a href="#" class="nav-pill-btn">Negosyo</a>
           <a href="#" class="nav-pill-btn">Tech & Innovation</a>
-          <a href="#" class="nav-pill-btn text-red"><i class="bi bi-exclamation-triangle-fill me-1 text-red"></i>Chismis</a>
+          <a href="#" class="nav-pill-btn text-red"><i class="bi bi-exclamation-triangle-fill me-1 text-red"></i>VoxGuard</a>
         </nav>
       </div>
 
-      <!-- Utilities -->
       <div class="d-flex align-items-center gap-2">
         <button class="btn btn-kiwi-green rounded-circle p-2.5 text-white hover-scale"><i class="bi bi-search"></i></button>
-        <button class="btn btn-light rounded-circle p-2.5 d-lg-none hover-scale" type="button" data-bs-toggle="collapse" data-bs-target="#kiwiNav" aria-expanded="false">
+        <button class="btn btn-light rounded-circle p-2.5 d-lg-none hover-scale" type="button" data-bs-toggle="collapse" data-bs-target="#kiwiNav">
           <i class="bi bi-list"></i>
         </button>
       </div>
-
     </div>
   </header>
 
+  <!-- MAIN CONTENT CONTAINER -->
   <div class="container-fluid news-wrapper px-3 py-3 content-offset">
 
     <!-- CONTINUOUS SCROLLING JUST IN TICKER -->
-<div class="just-in-strip kiwi-dark-gradient rounded-4 shadow-sm p-2 px-3 mb-4 d-flex align-items-center gap-3">
-  <div class="just-in-badge-wrapper d-flex align-items-center gap-2 text-nowrap z-2">
-    <span class="live-dot"></span>
-    <span class="fw-bold uppercase tracking-wider fs-9 text-white">JUST IN</span>
-  </div>
-  <div class="vertical-divider-light z-2"></div>
-  
-  <!-- Continuous Scrolling Marquee Track -->
-  <div class="marquee-wrapper flex-grow-1 overflow-hidden position-relative">
-    <div class="marquee-track d-flex align-items-center text-nowrap">
+    <div class="just-in-strip kiwi-dark-gradient rounded-4 shadow-sm p-2 px-3 mb-4 d-flex align-items-center gap-3">
+      <div class="just-in-badge-wrapper d-flex align-items-center gap-2 text-nowrap z-2">
+        <span class="live-dot"></span>
+        <span class="fw-bold uppercase tracking-wider fs-9 text-white">JUST IN</span>
+      </div>
+      <div class="vertical-divider-light z-2"></div>
       
-      <!-- Sequence 1 -->
-      <div class="marquee-content d-flex align-items-center gap-4 me-4">
-        <span><strong class="text-kiwi-zest">09:45 AM</strong> Heavy rainfall warning raised over Eastern Batangas area</span>
-        <span class="ticker-bullet">&bull;</span>
-        <span><strong class="text-kiwi-zest">09:30 AM</strong> Local stock index surges following new tech investments</span>
-        <span class="ticker-bullet">&bull;</span>
-        <span><strong class="text-kiwi-zest">09:12 AM</strong> Power restoration ongoing in select municipalities</span>
-        <span class="ticker-bullet">&bull;</span>
-        <span><strong class="text-kiwi-zest">08:50 AM</strong> New agricultural framework approved for Batangas farmers</span>
-        <span class="ticker-bullet">&bull;</span>
+      <div class="marquee-wrapper flex-grow-1 overflow-hidden position-relative">
+        <div class="marquee-track d-flex align-items-center text-nowrap">
+          <div class="marquee-content d-flex align-items-center gap-4 me-4">
+            <span><strong class="text-kiwi-zest">09:45 AM</strong> Heavy rainfall warning raised over Eastern Batangas area</span>
+            <span class="ticker-bullet">&bull;</span>
+            <span><strong class="text-kiwi-zest">09:30 AM</strong> Local stock index surges following new tech investments</span>
+            <span class="ticker-bullet">&bull;</span>
+            <span><strong class="text-kiwi-zest">09:12 AM</strong> Power restoration ongoing in select municipalities</span>
+            <span class="ticker-bullet">&bull;</span>
+            <span><strong class="text-kiwi-zest">08:50 AM</strong> New agricultural framework approved for Batangas farmers</span>
+            <span class="ticker-bullet">&bull;</span>
+          </div>
+          <div class="marquee-content d-flex align-items-center gap-4 me-4" aria-hidden="true">
+            <span><strong class="text-kiwi-zest">09:45 AM</strong> Heavy rainfall warning raised over Eastern Batangas area</span>
+            <span class="ticker-bullet">&bull;</span>
+            <span><strong class="text-kiwi-zest">09:30 AM</strong> Local stock index surges following new tech investments</span>
+            <span class="ticker-bullet">&bull;</span>
+            <span><strong class="text-kiwi-zest">09:12 AM</strong> Power restoration ongoing in select municipalities</span>
+            <span class="ticker-bullet">&bull;</span>
+            <span><strong class="text-kiwi-zest">08:50 AM</strong> New agricultural framework approved for Batangas farmers</span>
+            <span class="ticker-bullet">&bull;</span>
+          </div>
+        </div>
       </div>
-
-      <!-- Sequence 2 (Duplicate for Seamless Infinite Loop) -->
-      <div class="marquee-content d-flex align-items-center gap-4 me-4" aria-hidden="true">
-        <span><strong class="text-kiwi-zest">09:45 AM</strong> Heavy rainfall warning raised over Eastern Batangas area</span>
-        <span class="ticker-bullet">&bull;</span>
-        <span><strong class="text-kiwi-zest">09:30 AM</strong> Local stock index surges following new tech investments</span>
-        <span class="ticker-bullet">&bull;</span>
-        <span><strong class="text-kiwi-zest">09:12 AM</strong> Power restoration ongoing in select municipalities</span>
-        <span class="ticker-bullet">&bull;</span>
-        <span><strong class="text-kiwi-zest">08:50 AM</strong> New agricultural framework approved for Batangas farmers</span>
-        <span class="ticker-bullet">&bull;</span>
-      </div>
-
     </div>
-  </div>
-</div>
 
     <!-- MAIN TOP STORIES GRID -->
     <div class="row g-4">
@@ -320,6 +322,117 @@
     </div>
 
   </div>
+
+  <!-- FOOTER SECTION -->
+  <footer class="kiwi-dark-gradient text-white-50 pt-5 pb-3 mt-5 border-top border-secondary">
+    <div class="container-fluid news-wrapper px-4">
+      
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        
+        <!-- Column 1: Brand Info -->
+        <div class="col-lg-4 col-md-6">
+          <div class="d-flex align-items-center gap-2 mb-3">
+            <img src="logo.jpg" alt="Kiwi Logo" class="brand-logo-img">
+            <div>
+              <h5 class="fw-bold text-white font-serif mb-0">Kiwi Batangas</h5>
+              <small class="text-white-50 fs-9">Digital News Portal</small>
+            </div>
+          </div>
+          <p class="fs-8 text-white-50 mb-3 pe-lg-3">
+            Ang nangungunang pahayagang digital para sa mga pinakabagong balita, agrikultura, negosyo, at teknolohiya sa lalawigan ng Batangas.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn btn-sm btn-outline-light rounded-circle social-icon"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-light rounded-circle social-icon"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-light rounded-circle social-icon"><i class="bi bi-youtube"></i></a>
+            <a href="#" class="btn btn-sm btn-outline-light rounded-circle social-icon"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h6 class="text-white fw-bold font-serif mb-3 border-bottom border-kiwi-bright pb-1 d-inline-block">Mga Kategorya</h6>
+          <ul class="list-unstyled fs-8 footer-links mb-0">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">Pangunahing Balita</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">Agrikultura</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">Negosyo at Pamumuhunan</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">Tech & Innovation</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">Showbiz at Kultura</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Institutional / Services -->
+        <div class="col-lg-2 col-md-6 col-6">
+          <h6 class="text-white fw-bold font-serif mb-3 border-bottom border-kiwi-bright pb-1 d-inline-block">Tulong at Impormasyon</h6>
+          <ul class="list-unstyled fs-8 footer-links mb-0">
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">Tungkol sa Amin</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">Eskedyul ng Balita</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">VoxGuard Safety</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">Makipag-ugnayan</a></li>
+            <li class="mb-2"><a href="#" class="text-white-50 text-decoration-none hover-text-kiwi">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact & Office Info -->
+        <div class="col-lg-4 col-md-6">
+          <h6 class="text-white fw-bold font-serif mb-3 border-bottom border-kiwi-bright pb-1 d-inline-block">Tanggapan at Ugnayan</h6>
+          <div class="fs-8 text-white-50">
+            <p class="mb-2"><i class="bi bi-geo-alt-fill text-kiwi-bright me-2"></i> Lipa City, Batangas, Philippines</p>
+            <p class="mb-2"><i class="bi bi-telephone-fill text-kiwi-bright me-2"></i> (+63) 912-345-6789</p>
+            <p class="mb-3"><i class="bi bi-envelope-check-fill text-kiwi-bright me-2"></i> news@kiwibatangas.ph</p>
+            <span class="badge kiwi-zest-gradient text-dark fw-bold px-3 py-1.5 rounded-pill fs-9">
+              <i class="bi bi-shield-lock-fill me-1"></i> Official Digital Press Verification
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Credits / Copyright -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center pt-3 fs-9">
+        <p class="mb-2 mb-md-0 text-white-50">
+          &copy; 2026 <strong>Kiwi Batangas</strong>. All Rights Reserved. Powered by Kiwi Digital Tech.
+        </p>
+        <div class="d-flex gap-3 text-white-50">
+          <a href="#" class="text-white-50 text-decoration-none hover-text-white">Terms of Service</a>
+          <span>&bull;</span>
+          <a href="#" class="text-white-50 text-decoration-none hover-text-white">Editorial Guidelines</a>
+          <span>&bull;</span>
+          <a href="#" class="text-white-50 text-decoration-none hover-text-white">Sitemap</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <script>
+    function updatePhilippineTime() {
+      const timeContainer = document.getElementById('ph-date-time');
+      if (!timeContainer) return;
+
+      const options = {
+        timeZone: 'Asia/Manila',
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+      };
+
+      const now = new Date();
+      // Formats date into Philippine Standard Time (PST/GMT+8)
+      const formatter = new Intl.DateTimeFormat('en-PH', options);
+      timeContainer.textContent = `${formatter.format(now)} PST`;
+    }
+
+    // Run clock immediately and refresh every 1 second
+    updatePhilippineTime();
+    setInterval(updatePhilippineTime, 1000);
+  </script>
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

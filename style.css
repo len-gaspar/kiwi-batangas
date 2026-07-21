@@ -246,3 +246,116 @@ body {
     transform: translateX(-50%);
   }
 }
+
+
+/* --- TOP INFO BAR TIME DISPLAY --- */
+#ph-date-time {
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.top-info-bar {
+  font-size: 0.78rem;
+}
+
+
+/* ==========================================================================
+   KIWI BRAND COLOR PALETTE & FIXES
+   ========================================================================== */
+
+:root {
+  /* Core Brand Colors */
+  --kiwi-bark-dark: #1e261b;      /* Dark fuzzy kiwi skin (Backgrounds/Headers) */
+  --kiwi-bark-deep: #131a11;      /* Deep dark background */
+  --kiwi-pulp-emerald: #1e5a26;  /* Deep Emerald Green (Pulp) */
+  --kiwi-green-bright: #38a13a;  /* Bright Emerald Green (Accents/Icons) */
+  --kiwi-zest-flesh: #a3d922;    /* Vibrant Golden Zest / Flesh Green */
+  --kiwi-zest-bright: #c2f038;   /* High-visibility highlight text */
+  --kiwi-seed-black: #111410;    /* Seed black accent */
+}
+
+/* --- Dark Gradient Utility --- */
+.kiwi-dark-gradient {
+  background: linear-gradient(135deg, var(--kiwi-bark-deep) 0%, var(--kiwi-bark-dark) 100%) !important;
+}
+
+.kiwi-zest-gradient {
+  background: linear-gradient(135deg, var(--kiwi-zest-flesh) 0%, var(--kiwi-zest-bright) 100%) !important;
+}
+
+/* --- Text Color Fixes --- */
+.text-kiwi-dark {
+  color: var(--kiwi-bark-dark) !important;
+}
+
+.text-kiwi-bright {
+  color: var(--kiwi-green-bright) !important;
+}
+
+.text-kiwi-zest {
+  color: var(--kiwi-zest-bright) !important;
+}
+
+/* --- Footer & Top Bar Adjustments --- */
+footer {
+  background: linear-gradient(180deg, var(--kiwi-bark-dark) 0%, var(--kiwi-bark-deep) 100%) !important;
+  border-top: 3px solid var(--kiwi-green-bright) !important;
+}
+
+.border-kiwi-bright {
+  border-color: var(--kiwi-green-bright) !important;
+}
+
+/* Footer Link Hover States */
+.footer-links a {
+  color: rgba(255, 255, 255, 0.7) !important;
+  transition: all 0.2s ease-in-out;
+  display: inline-block;
+}
+
+.footer-links a:hover,
+.hover-text-kiwi:hover {
+  color: var(--kiwi-zest-bright) !important;
+  padding-left: 4px;
+}
+
+/* Social Icon Hover Button */
+.social-icon {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.8) !important;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  transition: all 0.25s ease;
+}
+
+.social-icon:hover {
+  background: linear-gradient(135deg, var(--kiwi-pulp-emerald), var(--kiwi-green-bright)) !important;
+  border-color: var(--kiwi-zest-flesh) !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(56, 161, 58, 0.3);
+}
+
+/* Navigation & Button Accents */
+.btn-kiwi-green {
+  background-color: var(--kiwi-pulp-emerald);
+  border-color: var(--kiwi-pulp-emerald);
+  color: #ffffff;
+}
+
+.btn-kiwi-green:hover {
+  background-color: var(--kiwi-green-bright);
+  border-color: var(--kiwi-green-bright);
+  color: #ffffff;
+}
+
+.nav-pill-btn.active {
+  background-color: var(--kiwi-pulp-emerald) !important;
+  color: #ffffff !important;
+}
