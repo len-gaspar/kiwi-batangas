@@ -28,7 +28,7 @@
         <span id="ph-date-time">Martes, Hulyo 21, 2026 | --:--:-- -- PH Standard Time</span>
       </span>
       <span class="vertical-divider-light"></span>
-      <span><i class="bi bi-cloud-sun me-1 text-kiwi-zest"></i> Lipa City 29°C</span>
+      <span><i class="bi bi-cloud-sun me-1 text-kiwi-zest"></i> Santo Tomas -10°C</span>
     </div>
 
     <!-- Right: USD/PHP Exchange Rate & Livestream -->
@@ -64,16 +64,37 @@
           <a href="#" class="nav-pill-btn">Agrikultura</a>
           <a href="#" class="nav-pill-btn">Negosyo</a>
           <a href="#" class="nav-pill-btn">Tech & Innovation</a>
-          <a href="#" class="nav-pill-btn text-red"><i class="bi bi-exclamation-triangle-fill me-1 text-red"></i>VoxGuard</a>
+          <a href="#" class="nav-pill-btn text-red"><i class="bi bi-exclamation-triangle-fill me-1 text-red"></i>Chismis</a>
         </nav>
       </div>
 
-      <div class="d-flex align-items-center gap-2">
-        <button class="btn btn-kiwi-green rounded-circle p-2.5 text-white hover-scale"><i class="bi bi-search"></i></button>
-        <button class="btn btn-light rounded-circle p-2.5 d-lg-none hover-scale" type="button" data-bs-toggle="collapse" data-bs-target="#kiwiNav">
-          <i class="bi bi-list"></i>
-        </button>
-      </div>
+      <!-- Right Action & Expandable Search Bar -->
+<div class="d-flex align-items-center gap-2">
+  
+  <!-- Expandable Search Container -->
+  <div class="search-box-wrapper position-relative" id="searchWrapper">
+    <input 
+      type="text" 
+      class="form-control search-input rounded-pill pe-5 ps-3 fs-9" 
+      id="searchInput" 
+      placeholder="Maghanap ng balita, paksa, o kwento..." 
+      aria-label="Search news"
+    >
+    <button 
+      class="btn btn-kiwi-green rounded-circle p-2.5 text-white hover-scale position-absolute end-0 top-0 h-100 search-trigger-btn" 
+      id="searchBtn"
+      type="button"
+      title="Search"
+    >
+      <i class="bi bi-search"></i>
+    </button>
+  </div>
+
+  <!-- Mobile Navigation Toggle Button -->
+  <button class="btn btn-light rounded-circle p-2.5 d-lg-none hover-scale" type="button" data-bs-toggle="collapse" data-bs-target="#kiwiNav">
+    <i class="bi bi-list"></i>
+  </button>
+</div>
     </div>
   </header>
 
