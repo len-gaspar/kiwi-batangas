@@ -67,24 +67,26 @@
       </div>
 
       <!-- Right Action & Expandable Search Bar -->
-      <div class="d-flex align-items-center gap-2">
-        <div class="search-box-wrapper position-relative" id="searchWrapper">
-          <input 
-            type="text" 
-            class="form-control search-input rounded-pill pe-5 ps-3 fs-9" 
-            id="searchInput" 
-            placeholder="Maghanap ng balita, paksa, o kwento..." 
-            aria-label="Search news"
-          >
-          <button 
-            class="btn btn-kiwi-green rounded-circle p-2.5 text-white hover-scale position-absolute end-0 top-0 h-100 search-trigger-btn" 
-            id="searchBtn"
-            type="button"
-            title="Search"
-          >
-            <i class="bi bi-search"></i>
-          </button>
-        </div>
+<div class="d-flex align-items-center gap-2">
+  
+  <!-- Expandable Search Container -->
+  <div class="search-box-wrapper position-relative" id="searchWrapper">
+    <input 
+      type="text" 
+      class="form-control search-input rounded-pill pe-5 ps-3 fs-9" 
+      id="searchInput" 
+      placeholder="Maghanap ng balita, paksa, o kwento..." 
+      aria-label="Search news"
+    >
+    <button 
+      class="btn btn-kiwi-green rounded-circle p-2.5 text-white hover-scale position-absolute end-0 top-0 h-100 search-trigger-btn" 
+      id="searchBtn"
+      type="button"
+      title="Search"
+    >
+      <i class="bi bi-search"></i>
+    </button>
+  </div>
 
         <button class="btn btn-light rounded-circle p-2.5 d-lg-none hover-scale" type="button" data-bs-toggle="collapse" data-bs-target="#kiwiNav">
           <i class="bi bi-list"></i>
@@ -216,17 +218,16 @@
 
       </div>
 
-      <!-- RIGHT SIDEBAR SECTION (ADS ALWAYS TOP RIGHT, TOP READS BELOW ADS) -->
-      <div class="col-lg-4 col-md-12 d-flex flex-column gap-4">
+      <!-- 3. RIGHT COLUMN: FEATURED CARD ON TOP, PINAKAMAINIT BELOW -->
+      <div class="col-lg-3 col-md-6 d-flex flex-column gap-3">
         
-        <!-- 1. ADVERTISEMENT CARD (ALWAYS TOP RIGHT) -->
-        <div class="bento-card ad-sidebar-card bg-white p-3 shadow-sm border-top-green" style="height: auto;">
-          <div class="d-flex align-items-center justify-content-between mb-2">
-            <span class="badge bg-light text-muted border text-uppercase tracking-wider fs-9 fw-normal">Patalastas</span>
-            <i class="bi bi-info-circle text-muted fs-9" title="Sponsored Content"></i>
-          </div>
-          <div class="img-zoom-container mb-2 rounded-3 overflow-hidden" style="aspect-ratio: 16/9;">
-            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=600&q=80" alt="Kapeng Barako" class="zoom-img w-100 h-100 object-fit-cover">
+        <!-- TOP CARD: FEATURED HEADLINE CARD -->
+        <div class="bento-card bg-white p-3 shadow-sm border-start-kiwi">
+          <div class="d-flex align-items-center gap-2 mb-2">
+            <span class="badge bg-kiwi-red-gradient text-white rounded-pill px-2.5 py-1 fs-9 fw-bold uppercase tracking-wider text-nowrap">
+              <i class="bi bi-lightning-charge-fill me-1"></i> Featured
+            </span>
+            <small class="text-muted fs-9 ms-auto">Headlines</small>
           </div>
           <span class="badge kiwi-zest-gradient text-dark fw-bold fs-9 mb-1">Lipa City Exclusive</span>
           <h6 class="fw-bold text-tech mb-1 font-serif fs-8">Authentic Kapeng Barako Direct from Farmers</h6>
@@ -235,6 +236,8 @@
             Bumili Ngayon <i class="bi bi-box-arrow-up-right ms-1"></i>
           </a>
         </div>
+
+       
 
         <!-- 2. PINAKAMAINIT / TOP READS (ALWAYS BELOW ADS) -->
         <div class="bento-card card-gradient-sidebar p-3 shadow-sm border-top-tech d-flex flex-column" style="height: auto;">
